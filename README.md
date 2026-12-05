@@ -36,8 +36,9 @@
 
 <p align="center">
 <a href="https://github.com/pepemxl">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=pepemxl&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=pepemxl&layout=compact&langs_count=12&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pepemxl&theme=algolia"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pepemxl&theme=algolia"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pepemxl&theme=algolia"/>
 </a>
 </p>
 
